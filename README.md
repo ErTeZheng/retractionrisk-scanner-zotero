@@ -11,6 +11,8 @@ Plugins: https://www.retractionrisk.com/plugin.html
 
 ### Download and install
 
+> **To update, install the new .xpi over the existing version. Do not uninstall the old version first.**
+
 1. Download the `.xpi` file from [Releases](https://github.com/ErTeZheng/retractionrisk-scanner-zotero/releases/latest).
 2. In Zotero, open **Tools → Plugins**, click the gear icon and choose **Install Add-on From File**.
 3. Select the downloaded `.xpi` file.
@@ -51,6 +53,8 @@ This repository provides documentation and installation packages.
 
 ### 安装
 
+> **升级时，请直接安装新版 .xpi 文件覆盖旧版。不要先卸载旧版。**
+
 打开本仓库的 Releases 页面，下载最新版本的 .xpi 安装包。在 Zotero 中打开 Tools → Plugins，点击齿轮，选择 Install Add-on From File，选择下载的文件。不要使用 GitHub 自动生成的 Source code 压缩包安装。
 
 ### 颜色警示
@@ -87,6 +91,8 @@ PubPeer 或社交媒体上的批评仅供进一步核查，不代表已经证实
 Zotero の文献一覧で、撤回状況、PubPeer コメント、X・Bluesky の否定的な投稿と色による注意表示を確認できます。
 
 ### インストール
+
+> **更新する際は、旧バージョンをアンインストールせずに、新しい .xpi ファイルをそのまま上書きインストールしてください。**
 
 このリポジトリの Releases から最新の .xpi をダウンロードします。Zotero で Tools → Plugins を開き、歯車から Install Add-on From File を選択してください。GitHub の Source code アーカイブはインストール用ではありません。
 
@@ -125,6 +131,8 @@ Consulta el estado de retractación, comentarios de PubPeer, menciones negativas
 
 ### Instalación
 
+> **Para actualizar, instala el nuevo archivo .xpi sobre la versión actual. No desinstales primero la versión anterior.**
+
 Descarga el archivo .xpi más reciente en Releases. En Zotero abre Tools → Plugins, pulsa el engranaje y selecciona Install Add-on From File. Los archivos Source code de GitHub no sirven para instalar el complemento.
 
 ### Colores
@@ -162,6 +170,8 @@ Consultez dans Zotero les rétractations, les commentaires PubPeer, les mentions
 
 ### Installation
 
+> **Pour mettre à jour le module, installez le nouveau fichier .xpi par-dessus la version actuelle sans la désinstaller au préalable.**
+
 Téléchargez le dernier fichier .xpi dans Releases. Dans Zotero, ouvrez Tools → Plugins, cliquez sur la roue dentée puis sur Install Add-on From File. Les archives Source code de GitHub ne sont pas des installateurs.
 
 ### Couleurs
@@ -198,6 +208,8 @@ Ce dépôt fournit de la documentation et des fichiers d’installation.
 Zeigt Rückzugsstatus, PubPeer-Kommentare, negative Erwähnungen auf X und Bluesky sowie farbige Hinweise direkt in Zotero an.
 
 ### Installation
+
+> **Installiere für ein Update die neue .xpi-Datei direkt über die vorhandene Version. Deinstalliere die alte Version vorher nicht.**
 
 Lade die neueste .xpi-Datei unter Releases herunter. Öffne in Zotero Tools → Plugins, klicke auf das Zahnrad und wähle Install Add-on From File. GitHubs Source-code-Archive sind keine Installationspakete.
 

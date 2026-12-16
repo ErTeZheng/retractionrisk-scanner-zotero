@@ -6,6 +6,8 @@
 
 ### 安装
 
+> **升级时，请直接安装新版 .xpi 文件覆盖旧版。不要先卸载旧版。**
+
 打开本仓库的 Releases 页面，下载最新版本的 .xpi 安装包。在 Zotero 中打开 Tools → Plugins，点击齿轮，选择 Install Add-on From File，选择下载的文件。不要使用 GitHub 自动生成的 Source code 压缩包安装。
 
 ### 颜色警示

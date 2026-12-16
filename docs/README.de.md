@@ -6,6 +6,8 @@ Zeigt Rückzugsstatus, PubPeer-Kommentare, negative Erwähnungen auf X und Blues
 
 ### Installation
 
+> **Installiere für ein Update die neue .xpi-Datei direkt über die vorhandene Version. Deinstalliere die alte Version vorher nicht.**
+
 Lade die neueste .xpi-Datei unter Releases herunter. Öffne in Zotero Tools → Plugins, klicke auf das Zahnrad und wähle Install Add-on From File. GitHubs Source-code-Archive sind keine Installationspakete.
 
 ### Farben

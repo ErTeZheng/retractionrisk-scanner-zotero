@@ -6,6 +6,8 @@ Zotero の文献一覧で、撤回状況、PubPeer コメント、X・Bluesky �
 
 ### インストール
 
+> **更新する際は、旧バージョンをアンインストールせずに、新しい .xpi ファイルをそのまま上書きインストールしてください。**
+
 このリポジトリの Releases から最新の .xpi をダウンロードします。Zotero で Tools → Plugins を開き、歯車から Install Add-on From File を選択してください。GitHub の Source code アーカイブはインストール用ではありません。
 
 ### 表示色

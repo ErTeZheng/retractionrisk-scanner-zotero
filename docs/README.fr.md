@@ -6,6 +6,8 @@ Consultez dans Zotero les rétractations, les commentaires PubPeer, les mentions
 
 ### Installation
 
+> **Pour mettre à jour le module, installez le nouveau fichier .xpi par-dessus la version actuelle sans la désinstaller au préalable.**
+
 Téléchargez le dernier fichier .xpi dans Releases. Dans Zotero, ouvrez Tools → Plugins, cliquez sur la roue dentée puis sur Install Add-on From File. Les archives Source code de GitHub ne sont pas des installateurs.
 
 ### Couleurs

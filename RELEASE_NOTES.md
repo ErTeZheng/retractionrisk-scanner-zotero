@@ -1,3 +1,13 @@
+# 0.1.14
+
+**To update, install the new .xpi over the existing version. Do not uninstall the old version first.**
+
+Download the .xpi file below. In Zotero, open Tools → Plugins, click the gear icon, choose Install Add-on From File and select the downloaded file. If you already clicked Remove, close the Plugins window and restart Zotero before installing.
+
+- PubPeer lookups now group up to 10 DOIs per request and match comments by DOI.
+- After a rate limit response (HTTP 429), the plugin pauses direct PubPeer requests for at least one minute and respects longer Retry-After delays.
+- A dash means the comment count is unavailable. The plugin retries when the item is displayed again after an hour. Confirmed counts, including zero, remain cached for seven days.
+
 # 0.1.13
 
 - The refresh button appears only when you hover over the Status cell or move keyboard focus into it.

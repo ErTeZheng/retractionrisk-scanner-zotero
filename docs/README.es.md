@@ -6,6 +6,8 @@ Consulta el estado de retractación, comentarios de PubPeer, menciones negativas
 
 ### Instalación
 
+> **Para actualizar, instala el nuevo archivo .xpi sobre la versión actual. No desinstales primero la versión anterior.**
+
 Descarga el archivo .xpi más reciente en Releases. En Zotero abre Tools → Plugins, pulsa el engranaje y selecciona Install Add-on From File. Los archivos Source code de GitHub no sirven para instalar el complemento.
 
 ### Colores
